@@ -5,7 +5,7 @@
 <div class="publications">
 <ol class="bibliography">
 
-{% for link in section.papers %}
+{% for link in section.papers %}{% unless link.hidden %}
 
 <li>
 <div class="pub-row">
@@ -48,7 +48,7 @@
 </div>
 </li>
 <br>
-
+{% endunless %}
 {% endfor %}
 
 </ol>

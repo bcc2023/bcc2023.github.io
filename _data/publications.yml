@@ -22,7 +22,7 @@ sections:
     image: ./assets/img/pubs/chi2027.png
 
   - title: "Generative User Interfaces: A Definition and Design Space"
-    authors: Katja Pott, Eunhye Kim, Chenyang Wang, Thiemo Wambsganss, Juho Kim, …, <strong>Beichen Xue</strong>, …, Matthias Söllner (50+ authors)
+    authors: Katja Pott, Eunhye Kim, …, <strong>Beichen Xue</strong>, …, Yue Jiang, et al. (students and supervisors each listed alphabetically after the first authors)
     conference: ACM CHI Conference on Human Factors in Computing Systems <strong>(CHI)</strong>, 2027.
     notes: Minor revision
     image: ./assets/img/pubs/chi2027.png
@@ -31,18 +31,21 @@ sections:
     authors: <strong>Beichen Xue</strong>, Andrew McNutt, Yue Jiang
     conference: Eurographics Conference on Visualization <strong>(EuroVis)</strong>, 2027.
     notes: Under review
+    hidden: true
     image: ./assets/img/pubs/eurovis2027.png
 
   - title: "Gaze in the Era of Foundation Models: A Survey of Integration, Interaction, and Evaluation"
     authors: Jinghui Hu, <strong>Beichen Xue</strong>, Hans Gellersen, Yue Jiang
     conference: ACM Transactions on Computer-Human Interaction <strong>(TOCHI)</strong>.
     notes: Under review
+    hidden: true
     image: ./assets/img/pubs/tochi.png
 
   - title: "How Human Is Human-Like? Interpreting Scanpath Similarity Metrics"
     authors: Parvin Emami, <strong>Beichen Xue</strong>, Yue Jiang, Luis A. Leiva
     conference: ACM Symposium on Eye Tracking Research and Applications <strong>(ETRA)</strong>, 2027.
     notes: Under review
+    hidden: true
     image: ./assets/img/pubs/etra2027.png
 
   - title: "State-Space Models With Layer-Wise Nonlinearity Are Universal Approximators With Exponential Decaying Memory"
