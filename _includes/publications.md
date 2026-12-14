@@ -1,9 +1,11 @@
-<h2 id="publications" style="margin: 2px 0px -15px;">Publications</h2>
+<h2 id="publications" style="margin: 2px 0px 16px;">Publications</h2>
 
+{% for section in site.data.publications.sections %}
+<h3 class="pub-section">{{ section.heading }}</h3>
 <div class="publications">
 <ol class="bibliography">
 
-{% for link in site.data.publications.main %}
+{% for link in section.papers %}
 
 <li>
 <div class="pub-row">
@@ -51,3 +53,4 @@
 
 </ol>
 </div>
+{% endfor %}
