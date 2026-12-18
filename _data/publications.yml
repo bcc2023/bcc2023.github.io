@@ -30,8 +30,6 @@ sections:
     authors: <strong>Beichen Xue</strong>, Andrew McNutt, Yue Jiang
     conference: Eurographics Conference on Visualization <strong>(EuroVis)</strong>, 2027.
     notes: Under review
-    hidden: true
-    image: ./assets/img/pubs/eurovis2027.png
 
   - title: "Gaze in the Era of Foundation Models: A Survey of Integration, Interaction, and Evaluation"
     authors: Jinghui Hu, <strong>Beichen Xue</strong>, Hans Gellersen, Yue Jiang
