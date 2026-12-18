@@ -77,3 +77,12 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 /* Keeps titles aligned for entries without a thumbnail */
 .publications ol.bibliography li .teaser-spacer { visibility: hidden; box-shadow: none; }
 @media (max-width: 480px) { .publications ol.bibliography li .teaser-spacer { display: none; } }
+
+/* Text, paper title and status colors */
+:root { --body-text: #333a42; --paper-title: #1f5fa8; --status-accepted: #1e7d3c; --status-review: #b35c00; --status-wip: #6b6f76; }
+body, autocolor { color: var(--body-text); }
+.publications ol.bibliography li .title, .publications ol.bibliography li .title a { color: var(--paper-title); }
+.publications ol.bibliography li .title a:hover { text-decoration: underline; }
+.publications ol.bibliography li .status { color: var(--status-wip); font-weight: bold; font-style: italic; }
+.publications ol.bibliography li .status-accepted { color: var(--status-accepted); }
+.publications ol.bibliography li .status-under-review { color: var(--status-review); }

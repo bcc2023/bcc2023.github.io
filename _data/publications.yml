@@ -38,7 +38,7 @@ sections:
 
   - title: "DashTrace: Understanding Task-Driven Visual Attention and Multimodal Behavior in Analytical Dashboards"
     authors: Yura Hwang, <strong>Beichen Xue</strong>, Yin Yang, Yue Jiang
-    conference: "Target submission: IEEE Visualization Conference <strong>(IEEE VIS)</strong>."
+    conference: "Target submission: <strong>IEEE VIS</strong>."
     notes: Work in progress
 
   - title: "State-Space Models With Layer-Wise Nonlinearity Are Universal Approximators With Exponential Decaying Memory"
