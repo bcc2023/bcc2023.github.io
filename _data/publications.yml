@@ -19,6 +19,7 @@ sections:
     authors: Katja Pott, Eunhye Kim, …, <strong>Beichen Xue</strong>, …, Yue Jiang, et al. (students and supervisors each listed alphabetically after the first authors)
     conference: ACM CHI Conference on Human Factors in Computing Systems <strong>(CHI)</strong>, 2027.
     notes: Accepted
+    arxiv: https://arxiv.org/abs/2612.10732
     image: ./assets/img/pubs/chi2027.png
 
   - title: "A Multi-Granularity Model of Dashboard Usage"
