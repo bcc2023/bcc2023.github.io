@@ -21,16 +21,14 @@ sections:
     notes: Accepted
     image: ./assets/img/pubs/chi2027.png
 
-  - title: "How Human Is Human-Like? Interpreting Scanpath Similarity Metrics"
-    authors: Parvin Emami, <strong>Beichen Xue</strong>, Yue Jiang, Luis A. Leiva
-    conference: ACM Symposium on Eye Tracking Research and Applications <strong>(ETRA)</strong>, 2027.
-    notes: Under review
-    hidden: true
-    image: ./assets/img/pubs/etra2027.png
-
   - title: "A Multi-Granularity Model of Dashboard Usage"
     authors: <strong>Beichen Xue</strong>, Andrew McNutt, Yue Jiang
     conference: Eurographics Conference on Visualization <strong>(EuroVis)</strong>, 2027.
+    notes: Under review
+
+  - title: "How Human Is Human-Like? Interpreting Scanpath Similarity Metrics"
+    authors: Parvin Emami, <strong>Beichen Xue</strong>, Yue Jiang, Luis A. Leiva
+    conference: ACM Symposium on Eye Tracking Research and Applications <strong>(ETRA)</strong>, 2027.
     notes: Under review
 
   - title: "Gaze in the Era of Foundation Models: A Survey of Integration, Interaction, and Evaluation"
